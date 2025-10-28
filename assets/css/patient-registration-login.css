@@ -1,0 +1,91 @@
+/* Style for input fields with class effect-17 */
+.effect-17 {
+  border: 0 !important; /* Remove default border */
+  padding: 4px 0 !important; /* Add padding */
+  border-bottom: 1px solid #ccc !important; /* Add bottom border */
+  background-color: transparent !important; /* Set background color to transparent */
+  flex: 1;
+}
+
+/* Style for focus border */
+.effect-17 ~ .focus-border {
+  position: absolute; /* Position the border absolutely */
+  bottom: 0; /* Align to bottom */
+  left: 50%; /* Center horizontally */
+  width: 0; /* Initially no width */
+  height: 2px; /* Set height */
+  background-color: #3399ff; /* Set border color */
+  transition: 0.4s; /* Add transition effect */
+}
+
+/* Style for focus border when input field is focused or has content */
+.effect-17:focus ~ .focus-border,
+.has-content.effect-17 ~ .focus-border {
+  width: 100%; /* Set width to full when focused or has content */
+  transition: 0.4s; /* Add transition effect */
+  left: 0; /* Align to left */
+}
+
+/* Style for label */
+.effect-17 ~ label {
+  position: absolute; /* Position the label absolutely */
+  left: 0; /* Align to left */
+  width: 100%; /* Set width to full */
+  top: 9px; /* Set top position */
+  color: #aaa; /* Set text color */
+  transition: 0.3s; /* Add transition effect */
+  z-index: -1; /* Place label below input */
+  letter-spacing: 0.5px; /* Add letter spacing */
+}
+
+/* Style for label when input field is focused or has content */
+.effect-17:focus ~ label,
+.has-content.effect-17 ~ label {
+  top: -16px; /* Move label up when focused or has content */
+  font-size: 12px; /* Reduce font size */
+  color: #3399ff; /* Change text color */
+  transition: 0.3s; /* Add transition effect */
+}
+
+/* Style for column layout */
+.col-3 {
+  margin: 40px 0%; /* Add margin */
+  position: relative; /* Necessary to give position: relative to parent */
+}
+
+/* Style for all text input fields */
+input[type="text"] {
+  font: 15px/24px "Lato", Arial, sans-serif; /* Set font */
+  color: #000000; /* Set text color */
+  width: 100%; /* Set width to full */
+  box-sizing: border-box; /* Include padding and border in width */
+  letter-spacing: 1px; /* Add letter spacing */
+}
+
+.role-selection-buttons {
+  margin-bottom: 10px;
+}
+
+#loader {
+  position: fixed;
+  z-index: 9999;
+  left: 50%;
+  top: 35%;
+  transform: translate(-50%, -50%);
+}
+.spinner {
+  border: 8px solid #f3f3f3;
+  border-top: 8px solid #06c0d8;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
